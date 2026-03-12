@@ -1,0 +1,24 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# Build
+build/
+*.o
+*.a
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.codebuddy/
+
+# Logs
+*.log
